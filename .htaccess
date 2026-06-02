@@ -1,0 +1,22 @@
+# Redirect root ke beranda.php
+DirectoryIndex beranda.php
+
+# Aktifkan rewrite engine
+RewriteEngine On
+
+# Redirect dari /index.php atau /index.html ke beranda.php
+RewriteRule ^index\.(php|html?)$ /beranda.php [R=302,L]
+
+# Redirect root path ke beranda.php
+RewriteRule ^$ /beranda.php [L]
+
+# Nonaktifkan directory listing
+Options -Indexes
+
+DirectoryIndex beranda.php
+Options -Indexes
+
+# Jangan blokir file PHP
+<FilesMatch "\.(php|html|css|js)$">
+    Allow from all
+</FilesMatch>

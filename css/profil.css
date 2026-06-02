@@ -1,0 +1,468 @@
+/* Profil Page Styles */
+.profile-section {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #ffcc00;
+    padding-bottom: 20px;
+}
+
+.profile-header h2 {
+    color: #00337c;
+    margin-bottom: 5px;
+    font-size: 1.5rem;
+}
+
+.profile-header h3 {
+    color: #001a33;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.profile-header img {
+    margin-top: 10px;
+}
+
+/* Tugas Deskripsi */
+.tugas-deskripsi {
+    background: #e8f4f8;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border-left: 5px solid #ffcc00;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* Visi Misi */
+.vision-mission {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.vision-box, .mission-box {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #ffcc00;
+}
+
+.vision-box h3, .mission-box h3 {
+    color: #00337c;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.vision-box p, .mission-box p {
+    margin-bottom: 15px;
+    font-style: italic;
+    color: #555;
+}
+
+.visi-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.visi-list li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+    text-align: justify;
+}
+
+.visi-list li:before {
+    content: "•";
+    color: #ffcc00;
+    font-weight: bold;
+    font-size: 1.2rem;
+    position: absolute;
+    left: 5px;
+}
+
+.mission-box ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.mission-box li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+    text-align: justify;
+}
+
+.mission-box li:before {
+    content: "✓";
+    color: #ffcc00;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* STRUKTUR ORGANISASI */
+.struktur-organisasi {
+    margin-top: 40px;
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.struktur-organisasi h3 {
+    color: #00337c;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+}
+
+.struktur-organisasi h4 {
+    color: #001a33;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 1.2rem;
+}
+
+/* Container Utama Tree */
+.org-tree-simple {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 1000px;
+    position: relative;
+}
+
+/* LEVEL 1: KEPALA STASIUN */
+.tree-root {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.org-card-kepala {
+    background: linear-gradient(135deg, #00337c 0%, #001a33 100%);
+    color: white;
+    padding: 20px 40px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 350px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 2;
+}
+
+.org-card-kepala strong {
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.org-card-kepala small {
+    font-size: 0.8rem;
+    opacity: 0.9;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.jabatan-kepala {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 4px 15px;
+    background: #ffcc00;
+    color: #00337c;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* Garis vertikal dari Kepala */
+.tree-line-vertical {
+    width: 2px;
+    height: 40px;
+    background: #00337c;
+    margin: 0 auto;
+}
+
+/* Garis horizontal cabang */
+.tree-line-horizontal {
+    width: 80%;
+    height: 2px;
+    background: #00337c;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* Container untuk 3 garis vertikal cabang */
+.tree-branches {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.tree-branch-vertical {
+    width: 2px;
+    height: 40px;
+    background: #00337c;
+    flex: 1;
+}
+
+/* LEVEL 2: TIGA KOORDINATOR */
+.tree-children {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    margin: 0;
+}
+
+.tree-child {
+    flex: 1;
+    text-align: center;
+    min-width: 280px;
+    max-width: 320px;
+}
+
+.org-card-koordinator {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    border-top: 4px solid #ffcc00;
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+.org-card-koordinator:hover {
+    transform: translateY(-5px);
+}
+
+.org-card-koordinator strong {
+    color: #00337c;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+}
+
+.org-card-koordinator small {
+    font-size: 0.7rem;
+    color: #666;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.jabatan-koordinator {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 4px 10px;
+    background: #ffcc00;
+    color: #00337c;
+    border-radius: 5px;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+/* Garis turun dari koordinator ke staff */
+.child-line {
+    width: 2px;
+    height: 30px;
+    background: #00337c;
+    margin: 15px auto 0 auto;
+}
+
+/* STAFF CONTAINER */
+.staff-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.staff-card {
+    flex: 1;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    border-top: 3px solid #ffcc00;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    min-width: 280px;
+    max-width: 320px;
+}
+
+.staff-card h5 {
+    color: #00337c;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #ddd;
+}
+
+.staff-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.staff-list-item {
+    padding: 8px 12px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 3px solid #ffcc00;
+    transition: all 0.3s ease;
+}
+
+.staff-list-item:hover {
+    background: #fff8e1;
+    transform: translateX(5px);
+}
+
+.staff-list-item strong {
+    color: #00337c;
+    display: block;
+    font-size: 0.85rem;
+}
+
+.staff-list-item small {
+    color: #888;
+    font-size: 0.65rem;
+    display: block;
+    margin-top: 3px;
+}
+
+/* Scrollbar styling */
+.staff-list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.staff-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.staff-list::-webkit-scrollbar-thumb {
+    background: #ffcc00;
+    border-radius: 10px;
+}
+
+/* Contact Info */
+.contact-info {
+    margin-top: 30px;
+    background: #00337c;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.contact-info h3 {
+    color: #ffcc00;
+    margin-bottom: 20px;
+}
+
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+    .org-tree-simple {
+        min-width: auto;
+    }
+    
+    .tree-children {
+        gap: 20px;
+    }
+    
+    .tree-child {
+        min-width: 240px;
+    }
+    
+    .staff-container {
+        gap: 20px;
+    }
+    
+    .staff-card {
+        min-width: 240px;
+    }
+}
+
+@media (max-width: 900px) {
+    .tree-children {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .tree-child {
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    .staff-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .staff-card {
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    /* Sembunyikan garis pada mobile */
+    .tree-line-vertical,
+    .tree-line-horizontal,
+    .tree-branches,
+    .child-line {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .vision-mission {
+        grid-template-columns: 1fr;
+    }
+    
+    .org-card-kepala {
+        min-width: auto;
+        padding: 15px 20px;
+    }
+    
+    .profile-section {
+        padding: 15px;
+    }
+    
+    .struktur-organisasi {
+        padding: 15px;
+    }
+    
+    .contact-details {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+footer {
+    background: #001a33;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
