@@ -89,7 +89,7 @@ $page_title = "Pelayanan Data";
             <li>📊 Evaluasi mutu pelayanan BMKG</li>
             <li>🎁 <strong>Ikuti survey sekarang!</strong></li>
         </ul>
-        <a href="https://www.bmkg.go.id/survei" class="btn-service" target="_blank"> Survey Kepuasan →</a>
+        <a href="https://eskm.bmkg.go.id/survey/663850/0/1/2026-03/2026/0" class="btn-service" target="_blank"> Survey Kepuasan →</a>
     </div>
 </div>
             </div>
